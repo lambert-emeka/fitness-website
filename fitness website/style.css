@@ -1,0 +1,419 @@
+/*
+
+---------------TYPOGRAPHY---------------
+
+View-port for larger screen - 1500px/150rems
+
+-----Fonts-----
+Total for root- 62.5%
+L-FONT- 40rems
+M-FONT- 15rems
+S-FONT- 5rem
+VS-FONT- 1rem.
+
+-----Box-----
+Border-radius- 0.5rem
+
+
+---------------COLOR---------------
+
+Primary-color - #231f20 (lighter black)
+Secondary-color - #ceb10c (gold dark)
+Tertiary-color - #f4f4f4  (ash)
+netural-color - #ffffff
+netural-color - #000000
+body-color - #f5f5f5
+Color used on the CTA-card of the about us page - #584c08 (dark-gold)
+
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #000000;
+}
+
+/* --------------------INDEX.HTML PAGE STARTS-------------------- */
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 150rem;
+  min-width: 30rem;
+  margin: 0 auto;
+  gap: 5rem;
+  background-color: #f5f5f5;
+}
+
+/* ------------header-section---------- */
+
+.logo {
+  width: 8rem;
+  border-radius: 1.5rem;
+}
+
+.header-container-index-page {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ceb10c;
+  padding: 1rem;
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+li {
+  list-style-type: none;
+}
+
+.header-nav-links {
+  text-decoration: none;
+  background-color: #231f20;
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+}
+
+.header-nav-links:link,
+.header-nav-links:visited {
+  color: #f4f4f4;
+  background-color: #231f20;
+  border: 0.2rem solid #231f20;
+}
+
+.header-nav-links:hover,
+.header-nav-links:active {
+  color: black;
+  background-color: #f4f4f4;
+  border: 0.2rem solid #f4f4f4;
+}
+
+/* -----HERO SECTION------ */
+
+.header-hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  background-image: url(images/man-1282232.jpg);
+  min-height: 40rem;
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: overlay;
+  background-color: #231f20;
+  color: #f4f4f4;
+  padding: 3rem;
+}
+
+h1 {
+  font-size: 5rem;
+  width: 900;
+}
+
+p {
+  font-size: 1.2rem;
+  width: 400;
+}
+
+img {
+  width: 100%;
+}
+
+span {
+  background-color: #ceb10c;
+  color: #231f20;
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.get-started-btn {
+  display: inline-block;
+  background: #ceb10c;
+  padding: 0.5rem 10rem;
+  margin-top: 1.5rem;
+  border: 0.2rem solid #231f20;
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+  color: #000000;
+}
+
+.get-started-btn:active {
+  background-color: #f4f4f4;
+  color: #000000;
+}
+.get-started-btn:visited {
+  background-color: #ceb10c;
+  color: #000000;
+}
+.get-started-btn:hover {
+  background-color: #f4f4f4;
+  color: #000000;
+}
+.get-started-btn:link {
+  background-color: #ceb10c;
+  color: #000000;
+}
+
+/* ----------MAIN-SECTION---------- */
+
+.main-container-index-page {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+/* -----REVIEW-SECTION-MAIN----- */
+.review-main {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  padding: 5rem;
+  background-image: url(images/victor-freitas-cE31OaOfjbw-unsplash.jpg);
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: overlay;
+  background-color: #231f20;
+}
+
+.review-main-image {
+  display: inline-block;
+  max-width: 250;
+  width: 100%;
+}
+
+.main-one {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 0.5rem;
+  background-color: #231f20;
+  color: #f4f4f4;
+  padding: 2rem;
+}
+
+.main-two {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 0.5rem;
+  background-color: #231f20;
+  color: #f4f4f4;
+  padding: 2rem;
+}
+
+.main-three {
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  border-radius: 0.5rem;
+  background-color: #231f20;
+  color: #f4f4f4;
+  padding: 2rem;
+}
+
+/* -----ABOUT US-MAIN----- */
+
+.about-us-main {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 5rem;
+  background-color: #231f20;
+  color: #f4f4f4;
+  padding: 5rem;
+  margin: 0 2rem;
+  border-radius: 2rem;
+}
+
+h2 {
+  font-size: 3.5rem;
+}
+
+.about-us-image-index-page {
+  display: inline-block;
+  max-width: 30rem;
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.about-us-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+}
+
+/* ----------FOOTER---------- */
+
+.footer-container-index-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+  padding: 2.5rem 5rem;
+  background-color: #ceb10c;
+  border: 0.2rem solid #231f20;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: o.5rem;
+  color: #000000;
+}
+
+.social-icons {
+  width: 2rem;
+}
+
+.logo-codetitans {
+  display: inline-block;
+  width: 100%;
+  max-width: 3rem;
+  border-radius: 50%;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 10rem;
+}
+
+.contact-us-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+}
+
+.social-icons-container-footer {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.code-titans-section-footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* --------------------INDEX.HTML PAGE ENDS-------------------- */
+
+/* ---------------------ABOUT.HTML PAGE STARTS-------------------- */
+
+.about-us-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 150rem;
+  min-width: 30rem;
+  margin: 0 auto;
+  gap: 5rem;
+  background-image: url(images/fitness-4879190.jpg);
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: overlay;
+  background-color: #231f20;
+  color: #f4f4f4;
+}
+
+.main-container-about-us-page {
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+}
+
+.about-us-text-about-us-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 5rem;
+  gap: 5rem;
+}
+
+.p-main-about-us-page {
+  line-height: 2rem;
+}
+
+.span-main-about-us-page {
+  background-color: #231f20;
+  display: inline-block;
+  color: #f4f4f4;
+  padding: 1.3rem 3rem;
+  font-size: 4rem;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  border: 0.2rem solid #ceb10c;
+}
+
+.about-us-image-about-us-page {
+  display: inline-block;
+  max-width: 80rem;
+  width: 100%;
+}
+
+.show-case-main-section-about-us-page {
+  display: flex;
+  flex-direction: column;
+  gap: 10rem;
+  align-items: center;
+  padding: 5rem;
+}
+
+.p2-main-section-about-us-page {
+  background-color: #231f20;
+  border-radius: 0.5rem;
+  padding: 1rem 2rem;
+}
+
+.a-main-section-about-us-page {
+  display: inline-block;
+  color: #f4f4f4;
+  padding: 1rem 10rem;
+  border: 0.3rem solid #ceb10c;
+  border-radius: 0.5rem;
+}
+
+.a-main-section-about-us-page:hover, .a-main-section-about-us-page:active {
+  background-color: #000000;
+  border: none;
+}
+
+.a-main-section-about-us-page:visited {
+  border: 0.3rem solid #ceb10c;
+}
+
+
